@@ -1,4 +1,3 @@
-# Simple_Linear_Regression
 # Simple Linear Regression
 
 Predicting salary based on years of experience using a simple linear regression model.
